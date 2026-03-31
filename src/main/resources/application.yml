@@ -1,0 +1,18 @@
+server:
+    port: 8080
+spring:
+    security:
+        saml2:
+            relyingparty:
+                registration:
+                    yidengtech-idaas:
+                        signing:
+                            credentials:
+                                certificate-location: "classpath:credentials/public.cer"  # 即公钥目录地址
+                        identityprovider:
+                            entity-id: https://idaas-api.yidengtech.com/third/saml/v1/app_cdcb493c7ee94f79a1b3ee55ce527258/metadata
+                            singlesignon:
+                                sign-request: false
+                                url: https://idaas-api.yidengtech.com/third/saml/v1/app_cdcb493c7ee94f79a1b3ee55ce527258/SingleSignOnService
+                            metadata-uri: https://idaas-api.yidengtech.com/third/saml/v1/app_cdcb493c7ee94f79a1b3ee55ce527258/metadata
+
