@@ -5,7 +5,7 @@
 
 本文档将深入介绍如何使用 SAML 2.0 协议 实现企业级 单点登录 (Single Sign-On, SSO)。无论您正在寻找 Keycloak、Okta、Auth0、AWS Cognito 还是 Microsoft Entra ID 的对接方案，本教程提供的标准 SAML 集成步骤 均能完美适配。
 
-更多信息，[您也可以点击此处，详细了解SAML协议各模式的时序和参数](https://www.yidengtech.com/248.html)。
+更多信息，[您也可以点击此处，了解SAML协议的时序](https://www.yidengtech.com/248.html)。
 
 ## 为什么选择本教程进行SAML SSO开发？
 在对接国际主流身份提供商（IdP）如 Okta、Auth0 或 AWS Cognito 时，国内开发者常面临以下挑战：
