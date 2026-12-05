@@ -23,7 +23,7 @@
 ## 本文将涵盖的核心内容
 SAML 协议原理简述：理解 SP (Service Provider) 与 IdP (Identity Provider) 的交互流程。
 - 通用配置步骤：适用于 Keycloak, Okta, Auth0, AWS Cognito, Azure AD (Entra ID) 的标准设置方法。
-- 亿登 IDaaS实战：如何在亿登控制台创建应用、下载元数据 (Metadata) 并配置断言消费服务 (ACS) URL。
+- 亿登 IDaaS 实战：如何在亿登控制台创建应用、下载元数据 (Metadata) 并配置断言消费服务 (ACS) URL。
 - 常见问题排查：解决签名验证失败、时间戳不同步等典型 SAML 错误。
   通过阅读本文，您将掌握一套通用的 SAML SSO 集成方案，不仅能快速利用 亿登 IDaaS 完成国内项目交付，也能无缝迁移至任何国际主流身份云平台。
 
