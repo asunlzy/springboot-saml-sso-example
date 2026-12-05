@@ -33,13 +33,7 @@ SAML 协议原理简述：理解 SP (Service Provider) 与 IdP (Identity Provide
 ### 步骤 2：创建应用
 创建一个标准协议的 SAML2.0 应用
 
-<table>
-   <tr>
-      <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/1.png" alt="亿登 IDaaS SAML 创建应用" style="display: block;">
-       </td>
-   </tr>
-</table>
+![亿登 IDaaS SAML 创建应用](images/1.png)
 
 ### 步骤 3：修改配置
 
@@ -66,13 +60,7 @@ spring:
 
 请按下图的步骤，完成上面配置文件的修改。
 
-<table>
-   <tr>
-      <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/2.png" alt="亿登 IDaaS SAML 协议端点" style="display: block;">
-       </td>
-   </tr>
-</table>
+![亿登 IDaaS SAML 协议端点](images/2.png)
 
 ### 步骤 4：在 idaas 中添加 sp 配置
 
@@ -80,56 +68,26 @@ spring:
 - 访问`http://localhost:8080/saml2/service-provider-metadata/yidengtech-idaas` 会自动下载本应用的元文件。
 - 点击 上传应用 metadata，上传刚才下载的应用元文件，会自动填充 SP Entity ID 和 断言消费地址，如下图所示
 
-<table>
-   <tr>
-      <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/3.png" alt="亿登 IDaaS SAML 协议配置" style="display: block;">
-       </td>
-   </tr>
-</table>
+![亿登 IDaaS SAML 协议配置](images/3.png)
 
 完成属性映射配置（可选）
 
-<table>
-   <tr>
-      <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/4.png" alt="亿登 IDaaS SAML 属性映射" style="display: block;">
-       </td>
-   </tr>
-</table>
+![亿登 IDaaS SAML 属性映射](images/4.png)
 
 ### 步骤 5：应用授权
 
 配置那些用户有权限登录此应用
 
-<table>
-   <tr>
-      <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/5.png" alt="亿登 IDaaS SAML 应用授权" style="display: block;">
-       </td>
-   </tr>
-</table>
+![亿登 IDaaS SAML 应用授权](images/5.png)
 
 ### 步骤 6：用户登录
 
 - 访问 `http://localhost:8080`，按照指引完成登录。
 
-<table>
-   <tr>
-      <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/6.png" alt="亿登 IDaaS SAML 完成登录" style="display: block;">
-       </td>
-   </tr>
-</table>
+![亿登 IDaaS SAML 完成登录](images/6.png)
 
 ### 步骤 7：登录成功
 
 - 用户登录成功后会跳转到原地址：`http://localhost:8080`
 
-<table>
-   <tr>
-      <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/7.png" alt="亿登 IDaaS SAML 登录成功" style="display: block;">
-       </td>
-   </tr>
-</table>
+![亿登 IDaaS SAML 登录成功](images/7.png)
