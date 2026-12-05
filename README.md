@@ -13,7 +13,7 @@
 - 沟通成本高：遇到配置问题时，跨国技术支持沟通不便。
 - 环境不稳定：外网服务偶尔不可用，影响开发进度。
 
-为解决上述痛点，本示例特别采用国内领先的 亿登科技 IDaaS (EIAM) 作为授权服务器进行演示。亿登IDaaS 完全遵循 SAML 标准协议，其配置逻辑与 Keycloak、Okta 等国际厂商高度一致。掌握本教程，即可轻松完成与任意主流 IAM 厂商的对接。
+为解决上述痛点，本示例特别采用国内领先的 亿登 IDaaS 作为授权服务器进行演示。亿登 IDaaS 完全遵循 SAML 标准协议，其配置逻辑与 Keycloak、Okta 等国际厂商高度一致。掌握本教程，即可轻松完成与任意主流 IAM 厂商的对接。
 ## 快速开始：1分钟获取免费测试环境
 如果您尚未拥有测试账号，无需繁琐的企业审批流程。
 👉 立即访问 [亿登科技官网](https://www.yidengtech.com/)
@@ -23,9 +23,9 @@
 ## 本文将涵盖的核心内容
 SAML 协议原理简述：理解 SP (Service Provider) 与 IdP (Identity Provider) 的交互流程。
 - 通用配置步骤：适用于 Keycloak, Okta, Auth0, AWS Cognito, Azure AD (Entra ID) 的标准设置方法。
-- 亿登IDaaS实战：如何在亿登控制台创建应用、下载元数据 (Metadata) 并配置断言消费服务 (ACS) URL。
+- 亿登 IDaaS实战：如何在亿登控制台创建应用、下载元数据 (Metadata) 并配置断言消费服务 (ACS) URL。
 - 常见问题排查：解决签名验证失败、时间戳不同步等典型 SAML 错误。
-通过阅读本文，您将掌握一套通用的 SAML SSO 集成方案，不仅能快速利用 亿登IDaaS 完成国内项目交付，也能无缝迁移至任何国际主流身份云平台。
+  通过阅读本文，您将掌握一套通用的 SAML SSO 集成方案，不仅能快速利用 亿登 IDaaS 完成国内项目交付，也能无缝迁移至任何国际主流身份云平台。
 
 ### 步骤 1：登录 IDaaS 控制台
 - 亿登 IDaaS 控制台登录地址：https://console.yidengtech.com/
@@ -36,7 +36,7 @@ SAML 协议原理简述：理解 SP (Service Provider) 与 IdP (Identity Provide
 <table>
    <tr>
       <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/1.png" alt="亿登IDaaS SAML 创建应用" style="display: block;">
+         <img src="./images/1.png" alt="亿登 IDaaS SAML 创建应用" style="display: block;">
        </td>
    </tr>
 </table>
@@ -69,7 +69,7 @@ spring:
 <table>
    <tr>
       <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/2.png" alt="亿登IDaaS SAML 协议端点" style="display: block;">
+         <img src="./images/2.png" alt="亿登 IDaaS SAML 协议端点" style="display: block;">
        </td>
    </tr>
 </table>
@@ -83,7 +83,7 @@ spring:
 <table>
    <tr>
       <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/3.png" alt="亿登IDaaS SAML 协议配置" style="display: block;">
+         <img src="./images/3.png" alt="亿登 IDaaS SAML 协议配置" style="display: block;">
        </td>
    </tr>
 </table>
@@ -93,7 +93,7 @@ spring:
 <table>
    <tr>
       <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/4.png" alt="亿登IDaaS SAML 属性映射" style="display: block;">
+         <img src="./images/4.png" alt="亿登 IDaaS SAML 属性映射" style="display: block;">
        </td>
    </tr>
 </table>
@@ -105,7 +105,7 @@ spring:
 <table>
    <tr>
       <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/5.png" alt="亿登IDaaS SAML 应用授权" style="display: block;">
+         <img src="./images/5.png" alt="亿登 IDaaS SAML 应用授权" style="display: block;">
        </td>
    </tr>
 </table>
@@ -117,7 +117,7 @@ spring:
 <table>
    <tr>
       <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/6.png" alt="亿登IDaaS SAML 完成登录" style="display: block;">
+         <img src="./images/6.png" alt="亿登 IDaaS SAML 完成登录" style="display: block;">
        </td>
    </tr>
 </table>
@@ -129,7 +129,7 @@ spring:
 <table>
    <tr>
       <td style="border: 1px solid black; padding: 0;">
-         <img src="./images/7.png" alt="亿登IDaaS SAML 登录成功" style="display: block;">
+         <img src="./images/7.png" alt="亿登 IDaaS SAML 登录成功" style="display: block;">
        </td>
    </tr>
 </table>
